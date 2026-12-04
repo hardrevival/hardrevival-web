@@ -3,11 +3,11 @@
   "url": "https://hardrevival.net",
   "language": "de",
   "type": "game-server",
-  "description": "Deutscher Minecraft-Hardcore-PvP-Server mit permadeath, Life Saver, Todes-Strukturen, Kopf-Trophäen und Wiederbelebungs-Ritual.",
+  "description": "Deutschsprachiger Minecraft-PvP-Server mit permadeath, Life Saver, Todes-Strukturen, Kopf-Trophäen und Wiederbelebungs-Ritual.",
   "services": [
     {
-      "name": "Hardcore-PvP-Spielbetrieb",
-      "description": "Permanenter Minecraft-Hardcore-PvP-Server: Jeder Spieler hat begrenzte Leben; der seltene Life-Saver-Gegenstand verhindert einmalig den endgültigen Tod. Kills, Tode und Wiederbelebungen werden automatisch erfasst.",
+      "name": "PvP-Spielbetrieb",
+      "description": "Permanenter Minecraft-PvP-Server: Jeder Spieler hat begrenzte Leben; der seltene Life-Saver-Gegenstand verhindert einmalig den endgültigen Tod. Kills, Tode und Wiederbelebungen werden automatisch erfasst.",
       "url": "https://hardrevival.net/"
     },
     {

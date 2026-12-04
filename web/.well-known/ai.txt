@@ -4,7 +4,7 @@
 
 ## Über diese Website
 
-HardRevival ist ein deutscher Minecraft-Hardcore-PvP-Server. Spieler kämpfen
+HardRevival ist ein deutschsprachiger Minecraft-PvP-Server. Spieler kämpfen
 mit permadeath-Einsätzen: ein seltener "Life Saver"-Gegenstand kann das letzte
 Leben retten, beim Tod ohne Life Saver hinterlässt der Spieler eine
 Todes-Struktur mit seinem Kopf als Trophäe, und Mitspieler können Gefallene
