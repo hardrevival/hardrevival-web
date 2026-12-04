@@ -52,6 +52,11 @@ body::before {
     border-radius: 4px;
 }
 
+::selection {
+    background: var(--accent-red);
+    color: var(--text-primary);
+}
+
 .hero {
     position: relative;
     min-height: 60vh;
