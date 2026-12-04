@@ -1,6 +1,6 @@
 # HardRevival
 
-> HardRevival is a German Minecraft hardcore PvP server. Players fight for
+> HardRevival is a German-speaking Minecraft PvP server. Players fight for
 > survival with permadeath-style stakes, a rare "Life Saver" item, death
 > structures that drop the victim's head as a trophy, and a revival ritual
 > that can bring fallen players back.
@@ -22,7 +22,6 @@ teammates back. The project is run by NeoFoxi.
 
 ## Community and profiles
 - [Discord](https://hardrevival.net/discord): Community server and support.
-- [GitHub](https://neofoxi.net/github): Source code and open projects.
 - [NeoFoxi](https://neofoxi.net): Website of the developer behind HardRevival.
 
 ## Related llms.txt
