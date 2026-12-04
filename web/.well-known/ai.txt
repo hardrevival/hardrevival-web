@@ -14,10 +14,6 @@ durch ein Wiederbelebungs-Ritual zurückholen. Betreiber: NeoFoxi
 ## Wichtige Seiten
 
 - https://hardrevival.net/ — Server-Übersicht und Spiel-Features
-- https://hardrevival.net/rules/ — Offizielles Serverregelwerk (HTML)
-- https://hardrevival.net/rules.pdf — Serverregelwerk als PDF
-- https://hardrevival.net/leaderboard/ — Globale Rangliste (Kills, Belebungen, Tode)
-- https://hardrevival.net/statistics/ — Spielerstatistiken
 
 ## Maschinelle Zusammenfassungen
 

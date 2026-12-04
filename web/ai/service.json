@@ -14,21 +14,6 @@
       "name": "Wiederbelebungs-Ritual",
       "description": "Gefallene Spieler hinterlassen eine Todes-Struktur mit ihrem Kopf als Trophäe. Mitspieler können über diesen Kopf und einen speziellen Mechanismus den Gefallenen wiederbeleben.",
       "url": "https://hardrevival.net/"
-    },
-    {
-      "name": "Globale Bestenliste",
-      "description": "Live-Rangliste aller Spieler, gewertet nach Kills, Wiederbelebungen und Toden.",
-      "url": "https://hardrevival.net/leaderboard/"
-    },
-    {
-      "name": "Spielerstatistiken",
-      "description": "Pro-Spieler-Statistiken: getötete Spieler, wiederbelebte Spieler, Tode und Wiederbelebungen durch andere Spieler.",
-      "url": "https://hardrevival.net/statistics/"
-    },
-    {
-      "name": "Serverregelwerk",
-      "description": "Offizielles Regelwerk mit elf Paragraphen zu Fair Play, PvP, Chat, Aufnahmen, Datenschutz und Strafen – als HTML und PDF.",
-      "url": "https://hardrevival.net/rules/"
     }
   ],
   "developer": {
