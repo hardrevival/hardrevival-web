@@ -56,7 +56,7 @@ body::before {
 }
 
 ::selection {
-    background: var(--accent-red);
+    background: rgba(239, 68, 68, 0.35);
     color: var(--text-primary);
 }
 
