@@ -7,6 +7,7 @@ from pathlib import Path
 URLS = [
     # (loc, changefreq, priority)
     ("https://hardrevival.net/", "monthly", "1.0"),
+    ("https://hardrevival.net/datenschutz/", "yearly", "0.3"),
 ]
 
 BASE = Path(__file__).resolve().parent.parent / "web"
