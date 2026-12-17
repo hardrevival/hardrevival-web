@@ -37,11 +37,12 @@
     font-weight: 900;
     line-height: 1.15;
     margin-bottom: 1rem;
-    background: linear-gradient(110deg, #ffffff 0%, rgba(239, 68, 68, 0.65) 50%, #ffffff 100%);
+    background: var(--title-gradient);
     background-size: 200% 100%;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
 }
 
 .legal-subtitle {
@@ -76,7 +77,12 @@
     font-size: 1.35rem;
     font-weight: 800;
     margin-bottom: 1rem;
-    color: var(--text-primary);
+    background: var(--title-gradient);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
 }
 
 .legal-card p {

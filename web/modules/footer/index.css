@@ -97,7 +97,12 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color: var(--text-primary);
+    background: var(--title-gradient);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer var(--title-shimmer-duration) linear infinite;
     margin-bottom: 1.5rem;
     position: relative;
     padding-bottom: 0.75rem;
